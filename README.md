@@ -1,2 +1,3 @@
-# create-a-sales-dashboard-with-revenue-ch
-AI-generated html dashboard
+# AI Dashboard
+
+Generated with AI Dashboard Builder.
